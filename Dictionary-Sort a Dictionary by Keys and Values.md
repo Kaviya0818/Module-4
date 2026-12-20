@@ -30,12 +30,14 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-```my_dict = {'banana': 3, 'apple': 5, 'cherry': 2, 'date': 4}
+```
+my_dict = {'banana': 3, 'apple': 5, 'cherry': 2, 'date': 4}
 sorted_by_keys = dict(sorted(my_dict.items()))
 sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
 print("Original Dictionary:", my_dict)
 print("Sorted by Keys:", sorted_by_keys)
-print("Sorted by Values:", sorted_by_values)```
+print("Sorted by Values:", sorted_by_values)
+```
 
 ## Sample Output
 <img width="842" height="293" alt="image" src="https://github.com/user-attachments/assets/59e68a84-e100-40f7-97c0-7fdf0e78dbae" />
